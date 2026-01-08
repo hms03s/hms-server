@@ -59,7 +59,7 @@ const register = async (data: CreateUserInput): Promise<IUserResponse> => {
       select: USER_SELECT,
     });
 
-    await sendVerificationEmail(updatedUser.email, updatedUser.name, emailVerifiedToken);
+    // await sendVerificationEmail(updatedUser.email, updatedUser.name, emailVerifiedToken);
     return updatedUser;
   }
 
@@ -110,6 +110,7 @@ const register = async (data: CreateUserInput): Promise<IUserResponse> => {
 
   return newUser;
 };
+
 const verifyEmail = async (token: string) => {
   const user = await prisma.user.findFirst({
     where: {
@@ -142,10 +143,10 @@ const resendVerification = async (email: string) => {
     where: { id: user.id },
     data: { emailVerifiedToken, emailVerifiedTokenExpires },
   });
-
-  const link = `${config.origin}/verify-email?token=${emailVerifiedToken}`;
-  const template = emailTemplates.verifyEmail(user.name, link);
-  await EmailService.sendEmail(user.email, template.subject, template.html, template.text);
+  // email
+  // const link = `${config.origin}/verify-email?token=${emailVerifiedToken}`;
+  // const template = emailTemplates.verifyEmail(user.name, link);
+  // await EmailService.sendEmail(user.email, template.subject, template.html, template.text);
 
   return { message: 'Verification email sent successfully' };
 };
@@ -177,23 +178,23 @@ const login = async (payload: LoginRequest): Promise<ILoginResponse> => {
   if (user.deactivate) {
     throw new ApiError(httpStatus.FORBIDDEN, 'Your account is inactive .Please contact support');
   }
-  if (!user.emailVerified) {
-    const emailVerifiedToken = uuidv4();
-    const emailVerifiedTokenExpires = new Date(Date.now() + 24 * 60 * 60 * 1000);
+  // if (!user.emailVerified) {
+  //   const emailVerifiedToken = uuidv4();
+  //   const emailVerifiedTokenExpires = new Date(Date.now() + 24 * 60 * 60 * 1000);
 
-    await prisma.user.update({
-      where: { id: user.id },
-      data: { emailVerifiedToken, emailVerifiedTokenExpires },
-    });
+  //   await prisma.user.update({
+  //     where: { id: user.id },
+  //     data: { emailVerifiedToken, emailVerifiedTokenExpires },
+  //   });
 
-    const link = `${config.origin}/verify-email?token=${emailVerifiedToken}`;
-    const template = emailTemplates.verifyEmail(user.name, link);
-    await EmailService.sendEmail(user.email, template.subject, template.html, template.text);
-    throw new ApiError(
-      httpStatus.FORBIDDEN,
-      'Your email address is not verified. Please check your email to activate your account.',
-    );
-  }
+  //   const link = `${config.origin}/verify-email?token=${emailVerifiedToken}`;
+  //   const template = emailTemplates.verifyEmail(user.name, link);
+  //   await EmailService.sendEmail(user.email, template.subject, template.html, template.text);
+  //   throw new ApiError(
+  //     httpStatus.FORBIDDEN,
+  //     'Your email address is not verified. Please check your email to activate your account.',
+  //   );
+  // }
 
   const tokens = generateTokens(user);
 
