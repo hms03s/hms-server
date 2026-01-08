@@ -122,7 +122,7 @@ const resendVerification = async (email) => {
         where: { id: user.id },
         data: { emailVerifiedToken, emailVerifiedTokenExpires },
     });
-    const link = `${config_1.default.client_url}/verify-email?token=${emailVerifiedToken}`;
+    const link = `${config_1.default.origin}/verify-email?token=${emailVerifiedToken}`;
     const template = templete_1.emailTemplates.verifyEmail(user.name, link);
     await send_email_1.EmailService.sendEmail(user.email, template.subject, template.html, template.text);
     return { message: 'Verification email sent successfully' };
@@ -158,7 +158,7 @@ const login = async (payload) => {
             where: { id: user.id },
             data: { emailVerifiedToken, emailVerifiedTokenExpires },
         });
-        const link = `${config_1.default.client_url}/verify-email?token=${emailVerifiedToken}`;
+        const link = `${config_1.default.origin}/verify-email?token=${emailVerifiedToken}`;
         const template = templete_1.emailTemplates.verifyEmail(user.name, link);
         await send_email_1.EmailService.sendEmail(user.email, template.subject, template.html, template.text);
         throw new apiError_1.default(http_status_1.default.FORBIDDEN, 'Your email address is not verified. Please check your email to activate your account.');

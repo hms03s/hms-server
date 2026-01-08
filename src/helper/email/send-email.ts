@@ -46,7 +46,7 @@ export class EmailService {
   }
 }
 export async function sendVerificationEmail(email: string, name: string, token: string) {
-  const link = `${config.client_url}/verify-email?token=${token}`;
+  const link = `${config.origin}/verify-email?token=${token}`;
   const template = emailTemplates.verifyEmail(name, link);
   await EmailService.sendEmail(email, template.subject, template.html, template.text);
 }

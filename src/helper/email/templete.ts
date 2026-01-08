@@ -202,12 +202,12 @@ Support: support@medixa.com
             </div>
             
             <div class="cta-buttons">
-              <a href="${config.client_url}/dashboard" class="cta-button">Go to Dashboard</a>
-              <a href="${config.client_url}/profile" class="cta-button" style="background: #2196F3;">Complete Profile</a>
+              <a href="${config.origin}/dashboard" class="cta-button">Go to Dashboard</a>
+              <a href="${config.origin}/profile" class="cta-button" style="background: #2196F3;">Complete Profile</a>
             </div>
             
             <div class="footer">
-              <p>Need help getting started? Check out our <a href="${config.client_url}/help">Getting Started Guide</a></p>
+              <p>Need help getting started? Check out our <a href="${config.origin}/help">Getting Started Guide</a></p>
               <p style="margin-top: 20px; color: #999; font-size: 12px;">
                 Happy to serve you,<br>
                 The Medixa Team

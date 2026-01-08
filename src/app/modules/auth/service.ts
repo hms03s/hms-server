@@ -143,7 +143,7 @@ const resendVerification = async (email: string) => {
     data: { emailVerifiedToken, emailVerifiedTokenExpires },
   });
 
-  const link = `${config.client_url}/verify-email?token=${emailVerifiedToken}`;
+  const link = `${config.origin}/verify-email?token=${emailVerifiedToken}`;
   const template = emailTemplates.verifyEmail(user.name, link);
   await EmailService.sendEmail(user.email, template.subject, template.html, template.text);
 
@@ -186,7 +186,7 @@ const login = async (payload: LoginRequest): Promise<ILoginResponse> => {
       data: { emailVerifiedToken, emailVerifiedTokenExpires },
     });
 
-    const link = `${config.client_url}/verify-email?token=${emailVerifiedToken}`;
+    const link = `${config.origin}/verify-email?token=${emailVerifiedToken}`;
     const template = emailTemplates.verifyEmail(user.name, link);
     await EmailService.sendEmail(user.email, template.subject, template.html, template.text);
     throw new ApiError(

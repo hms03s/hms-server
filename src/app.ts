@@ -9,12 +9,13 @@ import hpp from 'hpp';
 import httpStatus from 'http-status';
 
 import router from './app/routes';
+import config from './config/config';
 import globalErrorHandler from './middlewares/globalErrorHandler';
 
 const app: Application = express();
 app.use(
   cors({
-    origin: ['http://localhost:3000'], // Use an array for clarity
+    origin: [config.origin],
     credentials: true,
     methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
     allowedHeaders: ['Content-Type', 'Authorization', 'X-Requested-With', 'Accept'],

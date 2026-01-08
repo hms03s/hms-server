@@ -50,7 +50,7 @@ EmailService.transporter = nodemailer_1.default.createTransport({
     },
 });
 async function sendVerificationEmail(email, name, token) {
-    const link = `${config_1.default.client_url}/verify-email?token=${token}`;
+    const link = `${config_1.default.origin}/verify-email?token=${token}`;
     const template = templete_1.emailTemplates.verifyEmail(name, link);
     await EmailService.sendEmail(email, template.subject, template.html, template.text);
 }
