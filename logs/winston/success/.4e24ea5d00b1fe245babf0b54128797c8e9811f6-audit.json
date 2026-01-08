@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "D:\\hospital\\logs\\winston\\success\\.4e24ea5d00b1fe245babf0b54128797c8e9811f6-audit.json",
+    "files": [
+        {
+            "date": 1763325634951,
+            "name": "D:\\hospital\\logs\\winston\\success\\success-2025-11-17.log",
+            "hash": "9d30f4050b881ce0115354c41d1ca0c722c897634f68d7f7d9e6cd6ca354e205"
+        }
+    ],
+    "hashType": "sha256"
+}

@@ -1,0 +1,80 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "D:\\sreekanta\\hospital\\docbock\\server\\logs\\winston\\error\\.4e89eab4ac7f858d8810cc11b31dc0048aa8fd78-audit.json",
+    "files": [
+        {
+            "date": 1766600189979,
+            "name": "D:\\sreekanta\\hospital\\docbock\\server\\logs\\winston\\error\\error-2025-12-25.log",
+            "hash": "c9e570358b1e21b519b1c845cb7b84dc75acfd597fb7a0efb5dc22b6537ca294"
+        },
+        {
+            "date": 1766744186670,
+            "name": "D:\\sreekanta\\hospital\\docbock\\server\\logs\\winston\\error\\error-2025-12-26.log",
+            "hash": "ba4b3ab1c9ba97b7667a8e3cbbcb50efe60401eb0a7a25de2e2a3ee6f33a0364"
+        },
+        {
+            "date": 1766802023800,
+            "name": "D:\\sreekanta\\hospital\\docbock\\server\\logs\\winston\\error\\error-2025-12-27.log",
+            "hash": "a4b59ecbb559e18793256602d0aea2a90fbf74a89be14ce8d3b5114eca19765d"
+        },
+        {
+            "date": 1766918309679,
+            "name": "D:\\sreekanta\\hospital\\docbock\\server\\logs\\winston\\error\\error-2025-12-28.log",
+            "hash": "b15f80c9bbd3031130e557d5d56a304c42bd1ecd3c166d576597fa88d646422b"
+        },
+        {
+            "date": 1766947006000,
+            "name": "D:\\sreekanta\\hospital\\docbock\\server\\logs\\winston\\error\\error-2025-12-29.log",
+            "hash": "68973233fa8a4358e753155b1d951c7c6b83da8bd80f6f354ea94b68068a16ce"
+        },
+        {
+            "date": 1767032377502,
+            "name": "D:\\sreekanta\\hospital\\docbock\\server\\logs\\winston\\error\\error-2025-12-30.log",
+            "hash": "78302724f028bc8977e8206b18ae14ff8768026771562836631d8349e08c7165"
+        },
+        {
+            "date": 1767158918264,
+            "name": "D:\\sreekanta\\hospital\\docbock\\server\\logs\\winston\\error\\error-2025-12-31.log",
+            "hash": "848010a19b318ad035cd8d3d55cf9e30b04d227ca7c6c8ba4e33aecf5cca51d8"
+        },
+        {
+            "date": 1767204061240,
+            "name": "D:\\sreekanta\\hospital\\docbock\\server\\logs\\winston\\error\\error-2026-01-01.log",
+            "hash": "0b38b656f6bbbbc5db35ed50718d3fb4b3d11e4c53014cbf8228d2b200b7d687"
+        },
+        {
+            "date": 1767290509333,
+            "name": "D:\\sreekanta\\hospital\\docbock\\server\\logs\\winston\\error\\error-2026-01-02.log",
+            "hash": "186543c4e58ae32731f5bdcb66e4746aff4fb79eb558d3edcf21eebc6cb9f812"
+        },
+        {
+            "date": 1767377683273,
+            "name": "D:\\sreekanta\\hospital\\docbock\\server\\logs\\winston\\error\\error-2026-01-03.log",
+            "hash": "9830cbf1c24f7f4c8bcb97f4943d42edae6f1aa4c7c8228eba07e50cab0e33b0"
+        },
+        {
+            "date": 1767551441150,
+            "name": "D:\\sreekanta\\hospital\\docbock\\server\\logs\\winston\\error\\error-2026-01-05.log",
+            "hash": "7935b2df1c9eba1dd1314b7e0c28ae95bf79d53279261262cf184ca2d109b273"
+        },
+        {
+            "date": 1767636650285,
+            "name": "D:\\sreekanta\\hospital\\docbock\\server\\logs\\winston\\error\\error-2026-01-06.log",
+            "hash": "66b2005d6fd44bbf94c89ad43affe9c36572d3698b0bbbcdce4f6249aeb8518c"
+        },
+        {
+            "date": 1767722404689,
+            "name": "D:\\sreekanta\\hospital\\docbock\\server\\logs\\winston\\error\\error-2026-01-07.log",
+            "hash": "7b5716e7c679c0b86ddd2f8bea3af9a3fd7e1e0bb0e5dba8b7a19a3d03c149e7"
+        },
+        {
+            "date": 1767808960084,
+            "name": "D:\\sreekanta\\hospital\\docbock\\server\\logs\\winston\\error\\error-2026-01-08.log",
+            "hash": "343a44ea21845fc8ec2484adeecdebcd7ead14f0d5d1365632c9810aa52892db"
+        }
+    ],
+    "hashType": "sha256"
+}
